@@ -1,8 +1,8 @@
 main: me.sothatsit.flyingcarpet.FlyingCarpet
 author: sothatsit
 name: FlyingCarpet
-version: 1.4.1
-api-version: 1.13
+version: 1.4.1-lakuna.1
+api-version: '1.21'
 soft-depend: [WorldGuard, WorldEdit]
 commands:
    flyingcarpet:
